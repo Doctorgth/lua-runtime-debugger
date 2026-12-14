@@ -1,0 +1,23 @@
+# Build artifacts
+build/
+release/
+github_repo/
+*.exe
+*.dll
+*.lib
+*.exp
+*.obj
+*.res
+*.pdb
+*.ilk
+*.idb
+
+# Visual Studio / Editor files
+.vs/
+out/
+*.user
+*.suo
+
+# Local test scripts & context dumps
+*.lua
+context_dump.txt
